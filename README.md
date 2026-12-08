@@ -14,7 +14,7 @@ Firstly, make sure you have the latest version of [Rust](https://rust-lang.org) 
 
 Secondly, clone the repository and CD into it, e.g. `git clone https://github.com/Jstone751/advent-of-code && cd advent-of-code`.
 
-Thirdly, compile and run the specific puzzle's executable, e.g. `cargo build --release` to build everything or `cargo run --release -p day1p1` to run a specific project and `./target/release/day1p1` to run the built executable directly.
+Thirdly, compile and run the specific puzzle's executable, e.g. `cargo build --release` to build everything or `cargo run --release -p day1p1` to run a specific project and `./target/release/day1p1` to run the built executable directly. Input for the specific puzzle should be provided in a `input.txt` file in the project folder. The program will error if an input is not provided.
 
 ## Closing Notes 📝
 
